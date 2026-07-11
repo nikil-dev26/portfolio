@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+}
+
+.main{
+    height: 15vh;
+    width: 100vw;
+    position: fixed;
+    display: flex;
+    z-index: 1000;
+}
+
+.main .container1{
+    height: 15vh;
+    width: 50vw;
+    display: flex;
+    align-items:center;
+    background-color: rgb(220, 216, 216);
+    border-radius: 0px 0px 0px 20px;
+}
+
+.container1 img{
+    height: 6vh;
+    position: absolute;
+    left: 20px;
+}
+
+.container1 h2{
+    position: absolute;
+    left: 70px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.main .container2{
+    height: 15vh;
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: absolute;
+    right: 0px;
+    background-color: rgb(220, 216, 216);
+    border-radius: 0px 0px 20px 0px;
+}
+
+.container2 a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    color: black;
+    position: relative
+}
+
+.container2 a::after{
+    content: "";
+    position: absolute;
+    left: 0px;
+    bottom: -5px;
+    height: 2px;
+    width: 0%;
+    background-color: blue;
+}
+
+.container2 a:hover::after{
+    width: 100%;
+}
+
+
+
+
+
+
