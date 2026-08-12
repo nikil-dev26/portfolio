@@ -1,31 +1,239 @@
-.main2{
-    min-height: 100vh;
-    width: 100vw;
-    background: linear-gradient(to left,black,rgb(1, 1, 61),rgb(1, 1, 109),rgb(1, 1, 109),rgb(1, 1, 74),rgb(1, 1, 57),black,black);
-    padding-top: 15vh;
-    color:beige;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    z-index: 0;
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.main2 {
+    min-height: calc(100vh - 90px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 70px 20px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(99, 102, 241, 0.25),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #020617 0%,
+            #0f172a 45%,
+            #1e1b4b 100%
+        );
+
+    box-sizing: border-box;
+
+    color: #f8fafc;
+
+    overflow: hidden;
 }
 
-.about{
-    width: 60%;
-    padding-top: 100px;
-    margin: auto;
+
+/* =========================
+   ABOUT CARD
+========================= */
+
+.about {
+    width: min(850px, 90%);
+
+    padding: 50px 60px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.35);
+
+    transition: 0.4s ease;
+}
+
+
+/* =========================
+   CARD HOVER
+========================= */
+
+.about:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(129, 140, 248, 0.4);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.about h1 {
+
+    margin-bottom: 25px;
+
+    font-size: 42px;
+
+    color: #ffffff;
+
+    position: relative;
+}
+
+
+/* Heading line */
+
+.about h1::after {
+
+    content: "";
+
+    display: block;
+
+    width: 70px;
+
+    height: 4px;
+
+    margin-top: 12px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #6366f1,
+        #a855f7
+    );
+}
+
+
+/* =========================
+   PARAGRAPH
+========================= */
+
+.about p {
+
+    margin: 0;
+
+    font-size: 17px;
+
+    line-height: 1.9;
+
+    color: #cbd5e1;
+
     text-align: justify;
-    line-height: 1.8;
 }
 
-.about h1{
-    text-align: center;
-    padding-bottom: 30px;
+
+/* =========================
+   HELLO TEXT
+========================= */
+
+.about p span {
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    color: #818cf8;
+
+    text-shadow:
+        0 0 15px rgba(129, 140, 248, 0.3);
 }
 
-.about p{
-    text-indent: 50px;
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+    .main2 {
+
+        min-height: calc(100vh - 80px);
+
+        padding: 50px 15px;
+    }
+
+
+    .about {
+
+        width: 90%;
+
+        padding: 35px 30px;
+    }
+
+
+    .about h1 {
+
+        font-size: 34px;
+    }
+
+
+    .about p {
+
+        font-size: 16px;
+
+        line-height: 1.8;
+
+        text-align: left;
+    }
 }
 
-.about span{
-    font-weight: bolder;
-    font-style: italic;
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+    .main2 {
+
+        padding: 40px 12px;
+    }
+
+
+    .about {
+
+        width: 95%;
+
+        padding: 30px 22px;
+
+        border-radius: 16px;
+    }
+
+
+    .about h1 {
+
+        font-size: 30px;
+
+        margin-bottom: 20px;
+    }
+
+
+    .about h1::after {
+
+        width: 55px;
+
+        height: 3px;
+    }
+
+
+    .about p {
+
+        font-size: 14px;
+
+        line-height: 1.8;
+    }
+
+
+    .about p span {
+
+        font-size: 18px;
+    }
 }

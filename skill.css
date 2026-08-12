@@ -1,55 +1,318 @@
-.main2{
+/* =========================
+   SKILLS PAGE
+========================= */
+
+.main2 {
     min-height: 100vh;
     width: 100%;
-    background: linear-gradient(to left,black,rgb(1, 1, 61),rgb(1, 1, 109),rgb(1, 1, 109),rgb(1, 1, 74),rgb(1, 1, 57),black,black);
-    padding-top: 15vh;
-    color:beige;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    z-index: 0;
+
+    padding: 100px 5% 70px;
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(99, 102, 241, 0.25),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #020617 0%,
+            #0f172a 45%,
+            #1e1b4b 100%
+        );
+
+    color: #f8fafc;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    overflow: hidden;
 }
 
-.main2 .skill{
-    width: 80%;
-    margin: auto;
-    padding-top: 50px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 50px;
-    
-}
 
-.main2 h2{
-    margin-top: 30px;
+/* =========================
+   SKILLS TITLE
+========================= */
+
+.main2 h2 {
+    margin: 20px 0 50px;
+
     text-align: center;
-    padding-bottom: 10px;
-    text-decoration: underline;
-    text-underline-offset: 5px;
+
+    font-size: 40px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    position: relative;
 }
 
-.skill img{
-    width: 50px;
-    height: 50px;
+
+/* Title underline */
+
+.main2 h2::after {
+    content: "";
+
+    display: block;
+
+    width: 65px;
+    height: 4px;
+
+    margin: 12px auto 0;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        90deg,
+        #6366f1,
+        #a855f7
+    );
+}
+
+
+/* =========================
+   SKILL GRID
+========================= */
+
+.main2 .skill {
+
+    width: 80%;
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding-top: 10px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================
+   SKILL ITEM
+========================= */
+
+.item {
+
+    min-height: 150px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    padding: 25px;
+
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.25);
+
+    transition: 0.35s ease;
+}
+
+
+/* Hover */
+
+.item:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(129, 140, 248, 0.5);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================
+   SKILL IMAGE
+========================= */
+
+.skill img {
+
+    width: 60px;
+    height: 60px;
+
     object-fit: contain;
+
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+
+.item:hover img {
+
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   SKILL NAME
+========================= */
+
+.item p {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #cbd5e1;
+
+    font-size: 15px;
+
+    font-style: normal;
+
+    text-indent: 0;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   EXPRESS IMAGE
+========================= */
+
+#ex {
+
+    background-color: white;
+
+    padding: 5px;
+
     border-radius: 10px;
 }
 
-.item{
-    grid-column: span 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-}
 
-#ex{
-    background-color: white;
-}
+/* =========================
+   CONTENT
+========================= */
 
-.content{
+.content {
+
     width: 70%;
-    margin: auto;
-    padding-top: 80px;
+    max-width: 850px;
+
+    margin: 70px auto 0;
+
+    padding: 30px;
+
     text-indent: 30px;
+
     font-style: italic;
-    line-height: 1.5;
+
+    line-height: 1.8;
+
+    color: #94a3b8;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border-left: 3px solid #6366f1;
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .main2 .skill {
+
+        width: 90%;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 20px;
+    }
+
+
+    .content {
+
+        width: 85%;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .main2 {
+
+        padding: 60px 5% 50px;
+    }
+
+
+    .main2 h2 {
+
+        font-size: 32px;
+
+        margin-bottom: 35px;
+    }
+
+
+    .main2 .skill {
+
+        width: 95%;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 15px;
+    }
+
+
+    .item {
+
+        min-height: 130px;
+
+        padding: 20px 10px;
+    }
+
+
+    .skill img {
+
+        width: 50px;
+        height: 50px;
+    }
+
+
+    .item p {
+
+        font-size: 13px;
+    }
+
+
+    .content {
+
+        width: 90%;
+
+        padding: 20px;
+
+        font-size: 14px;
+
+        text-align: left;
+
+        text-indent: 0;
+    }
 }

@@ -1,17 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>homePage</title>
+
+    <title>Contact | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="contact.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
+
+    <!-- Navbar -->
+
     <div class="main">
+
         <div class="container1">
-            <img src="logo.png" alt="logo">
+            <img src="image/logo.png" alt="logo">
             <h2>Portfolio</h2>
         </div>
 
@@ -21,61 +32,142 @@
             <a href="education.html">Education</a>
             <a href="project.html">Project</a>
             <a href="skill.html">Skills</a>
-            <a href="contact.html">Contact</a>
+            <a href="contact.html" class="active">Contact</a>
         </div>
+
     </div>
+
+
+    <!-- Contact Section -->
 
     <div class="contact">
+
+        <!-- Contact Information -->
+
         <div class="info">
+
+            <span class="small-title">GET IN TOUCH</span>
+
             <h1>Contact Me</h1>
-            <p>Let's connect! Feel free to reach out for job opportunities, collaborations, or any questions.</p>
+
+            <p>
+                Let's connect! Feel free to reach out for job opportunities,
+                collaborations, or any questions.
+            </p>
+
+
             <table>
+
                 <tr>
-                    <td><i class="fa-solid fa-envelope"></i></td>
-                    <td>Email</td> 
-                    <td>:</td> 
-                    <td>nikilvijay2605@gmail.com</td> 
+                    <td>
+                        <i class="fa-solid fa-envelope"></i>
+                    </td>
+
+                    <td>Email</td>
+
+                    <td>:</td>
+
+                    <td>nikilvijay2605@gmail.com</td>
                 </tr>
+
+
                 <tr>
-                    <td><i class="fa-brands fa-linkedin"></i></td>
-                    <td>LinkedIn</td> 
-                    <td>:</td> 
-                    <td>linkedin.com/in/yourname</td> 
+                    <td>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </td>
+
+                    <td>LinkedIn</td>
+
+                    <td>:</td>
+
+                    <td>linkedin.com/in/yourname</td>
                 </tr>
+
+
                 <tr>
-                    <td><i class="fa-brands fa-github"></i></td>
-                    <td>GitHub</td> 
-                    <td>:</td> 
-                    <td>github.com/yourname</td> 
+                    <td>
+                        <i class="fa-brands fa-github"></i>
+                    </td>
+
+                    <td>GitHub</td>
+
+                    <td>:</td>
+
+                    <td>github.com/yourname</td>
                 </tr>
+
+
                 <tr>
-                    <td><i class="fa-solid fa-location-dot"></i></td>
-                    <td>Location</td> 
-                    <td>:</td> 
-                    <td>Erode, Tamil Nadu</td> 
+                    <td>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </td>
+
+                    <td>Location</td>
+
+                    <td>:</td>
+
+                    <td>Erode, Tamil Nadu</td>
                 </tr>
+
             </table>
+
         </div>
+
+
+        <!-- Contact Form -->
 
         <div class="send">
-            <form >
-                <h3>CONTACT FORM :</h3>
-                <label for="name">Name :</label>
-                <input type="text" id="name" placeholder="Type your Name"><br>
 
-                <label for="no">Number :</label>
-                <input type="number" id="no" placeholder="Type your Number"><br>
+            <form>
 
-                <label for="mess">Message Me :</label>
-                <textarea maxlength="50" rows="5" cols="10" id="mess"></textarea>
+                <h3>Send Me a Message</h3>
 
-                <button>Send Message</button>
+                <label for="name">Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                >
+
+
+                <label for="no">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="no"
+                    placeholder="Enter your phone number"
+                >
+
+
+                <label for="mess">Message</label>
+
+                <textarea
+                    id="mess"
+                    maxlength="200"
+                    rows="5"
+                    placeholder="Write your message..."
+                ></textarea>
+
+
+                <button type="submit">
+                    Send Message
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
             </form>
 
-            
         </div>
-        <p>Designed & Developed by Nikil V❤️</p>
+
+
+        <!-- Footer -->
+
+        <p class="footer">
+            Designed & Developed by Nikil V ❤️
+        </p>
 
     </div>
+
 </body>
+
 </html>
