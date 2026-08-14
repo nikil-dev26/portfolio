@@ -19,7 +19,7 @@
             #1e1b4b 100%
         );
 
-    padding-top: 80px;
+    padding-top: 20px;
 
     color: #f8fafc;
 
@@ -188,13 +188,13 @@
     position: absolute;
 
     right: 12%;
-    top: 150px;
+    top: 80px;
 
     border-radius: 50%;
 
     background:
         linear-gradient(
-            135deg,
+            360deg,
             #312e81,
             #6366f1
         );
