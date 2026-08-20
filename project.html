@@ -26,20 +26,36 @@
 
         <div class="project">
             <h2>MY PROJECTS</h2>
+
             <div class="first">
-                <h4>1. AssetOps HUB</h4>
-                <p>AssetOps Hub is an asset management application that helps organizations track, assign, and manage company assets efficiently while maintaining accurate records and asset status information.</p>
-                <button>Explanation</button>
-                <button>GitHub</button>
+                <h4>1. Ai-powered E-commerce Website</h4>
+                <p>ShopSmart is a React-based e-commerce application for browsing and purchasing products online.
+                    It includes product search, category browsing, product listing, cart management, quantity control, and order summary.Built using React.js, JavaScript, HTML, CSS, with reusable components and state management using useState.</p>
+                
+                <button onClick="{ecommerceBtn()}">GitHub</button>
             </div>
+            
 
             <div class="second">
                 <h4>2. Personal Portfolio Website</h4>
                 <p>Personal Portfolio Website is a responsive web application that showcases my skills, projects, education, and contact information. It provides a professional platform to highlight my work and achievements.</p>
-                <button>Explanation</button>
-                <button>GitHub</button>
+               <button onClick={portfolioBtn()}>
+                GitHub
+                </button>
             </div>
+
+            
         </div>
+
+        <script>
+            function portfolioBtn(){
+                window.location.href = "https://nikil-dev26.github.io/portfolio";
+            }
+
+            function ecommerceBtn(){
+                window.location.href = 'https://nikil-dev26.github.io/Ai-powered-ecommerce/';
+            }
+        </script>
     
 
 </body>
