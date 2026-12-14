@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikil V — Full Stack Web Developer</title>
+    <meta name="claude:search" content="A personal developer portfolio website for a full stack web developer. Visitors read the bio, browse skills, projects, experience, education and certification, download a resume and send a message through a contact form. Dark and light themes with a coral and cobalt accent, timelines and project cards." />
+    <meta name="description" content="Nikil V is a Full Stack Web Developer from Erode, Tamil Nadu, building responsive React interfaces and Node.js, Express and MongoDB back ends." />
+    <meta name="author" content="Nikil V" />
+    <meta name="theme-color" content="#0C0F14" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nikil V — Full Stack Web Developer" />
+    <meta property="og:description" content="Portfolio of Nikil V, a Full Stack Web Developer working with React, Node.js, Express and MongoDB." />
+    <meta name="twitter:card" content="summary" />
+    <!-- After deploying, add: <link rel="canonical" href="https://YOUR-DOMAIN/" /> and og:url / og:image -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nikil V",
+        "jobTitle": "Full Stack Web Developer",
+        "email": "mailto:nikilvijay2605@gmail.com",
+        "telephone": "+91-9787719121",
+        "address": { "@type": "PostalAddress", "addressLocality": "Erode", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Erode Arts and Science College" },
+          { "@type": "CollegeOrUniversity", "name": "Nandha Arts and Science College" }
+        ],
+        "sameAs": ["https://github.com/nikil-dev26", "https://www.linkedin.com/in/nikil2002"]
+      }
+    </script>
+    <script>
+      // Apply the saved (or system) theme before first paint to avoid a flash.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        if (t === 'dark') document.documentElement.classList.add('dark');
+        document.documentElement.style.colorScheme = t;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding:24px;font-family:sans-serif">Nikil V — Full Stack Web Developer. Email: nikilvijay2605@gmail.com · Phone: +91 9787719121</p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

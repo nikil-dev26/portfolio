@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens (RGB channels so Tailwind can apply opacity). */
+:root {
+  --bg: 250 250 247;
+  --surface: 255 255 255;
+  --ink: 14 17 23;
+  --muted: 88 94 110;
+  --line: 14 17 23;
+  --coral: 226 78 36;
+  --cobalt: 49 82 214;
+  --mint: 5 150 105;
+}
+.dark {
+  --bg: 12 15 20;
+  --surface: 20 24 32;
+  --ink: 238 240 245;
+  --muted: 150 157 175;
+  --line: 255 255 255;
+  --coral: 255 112 72;
+  --cobalt: 116 143 252;
+  --mint: 52 211 153;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    overflow-x: clip;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+    letter-spacing: -0.02em;
+  }
+  ::selection {
+    background: rgb(var(--coral) / 0.3);
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--coral));
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8;
+  }
+  .card {
+    @apply rounded-3xl border border-line/10 bg-surface/70 backdrop-blur-sm;
+    box-shadow: 0 1px 0 rgb(var(--line) / 0.04), 0 20px 50px -30px rgb(0 0 0 / 0.35);
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line/10 bg-line/[0.03] px-3 py-1 text-[13px] font-medium text-ink/85;
+  }
+  .chip-pending {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-dashed border-line/25 px-3 py-1 text-[13px] font-medium text-muted;
+  }
+  .btn {
+    @apply relative inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full px-5 text-[15px] font-semibold transition duration-200 active:scale-[0.97];
+  }
+  .btn-primary {
+    @apply btn text-white;
+    background: linear-gradient(120deg, rgb(var(--coral)), rgb(var(--coral) / 0.85) 40%, rgb(var(--cobalt)));
+    background-size: 180% 100%;
+    box-shadow: 0 10px 30px -10px rgb(var(--coral) / 0.6);
+  }
+  .btn-primary:hover {
+    background-position: 100% 0;
+    box-shadow: 0 14px 36px -10px rgb(var(--cobalt) / 0.6);
+  }
+  .btn-ghost {
+    @apply btn border border-line/15 bg-surface/60 text-ink hover:border-line/30 hover:bg-surface;
+  }
+  .icon-btn {
+    @apply inline-flex h-11 w-11 items-center justify-center rounded-full border border-line/10 bg-surface/60 text-ink/80 transition hover:-translate-y-0.5 hover:border-coral/50 hover:text-coral;
+  }
+  .gradient-text {
+    background: linear-gradient(100deg, rgb(var(--coral)), rgb(var(--cobalt)));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-sm font-semibold text-coral;
+  }
+  .field {
+    @apply w-full rounded-2xl border border-line/15 bg-bg/60 px-4 py-3 text-base text-ink placeholder:text-muted/70 transition focus:border-coral/60 focus:outline-none focus:ring-4 focus:ring-coral/15;
+  }
+}
+
+/* Faint grid that fades out toward the bottom. */
+.bg-grid {
+  background-image: linear-gradient(rgb(var(--line) / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--line) / 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
+}
+
+/* Cursor spotlight used by project cards. */
+.spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(var(--coral) / 0.12), transparent 45%);
+}
+.spotlight:hover::before {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
