@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Profile photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2230"/><stop offset="1" stop-color="#0C0F14"/></linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5C7CFA"/><stop offset="1" stop-color="#FF6A3D"/></linearGradient>
+    <radialGradient id="glow" cx=".7" cy=".2" r=".7"><stop offset="0" stop-color="#FF6A3D" stop-opacity=".35"/><stop offset="1" stop-color="#FF6A3D" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <rect width="600" height="720" fill="url(#glow)"/>
+  <circle cx="300" cy="270" r="110" fill="none" stroke="url(#fg)" stroke-width="6" opacity=".9"/>
+  <path d="M110 720c10-150 92-240 190-240s180 90 190 240" fill="none" stroke="url(#fg)" stroke-width="6" opacity=".9"/>
+  <text x="300" y="300" text-anchor="middle" font-family="Sora, Arial, sans-serif" font-weight="700" font-size="84" fill="#F2F4F8">NV</text>
+</svg>
