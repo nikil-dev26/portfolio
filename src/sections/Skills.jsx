@@ -23,7 +23,7 @@ export default function Skills() {
                 aria-hidden="true"
               />
               <div className="relative flex items-center gap-3">
-                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-line/[0.06] text-ink transition group-hover:bg-coral group-hover:text-white">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-line/[0.06] text-ink transition group-hover:bg-coral group-hover:text-black">
                   <Icon name={s.icon} />
                 </span>
                 <div>
@@ -33,7 +33,7 @@ export default function Skills() {
               </div>
               <ul className="relative mt-6 flex flex-wrap gap-2">
                 {s.items.map((item) => (
-                  <li key={item} className="chip transition hover:border-coral/40 hover:text-coral">
+                  <li key={item} className="chip glow transition hover:border-coral/40 hover:text-coral">
                     {item}
                   </li>
                 ))}

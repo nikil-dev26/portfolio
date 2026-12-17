@@ -134,7 +134,7 @@ export default function Contact() {
           {methods.map((m) => {
             const inner = (
               <>
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-coral/10 text-coral transition group-hover:bg-coral group-hover:text-white">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-coral/30 text-coral dark:bg-coral/10 transition group-hover:bg-coral group-hover:text-black">
                   <Icon name={m.icon} />
                 </span>
                 <span className="min-w-0">

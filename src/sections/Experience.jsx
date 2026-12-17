@@ -38,7 +38,7 @@ export default function Experience() {
                   <ul className="mt-3 grid gap-x-8 gap-y-2.5 md:grid-cols-2">
                     {job.points.map((pt) => (
                       <li key={pt} className="flex gap-3 leading-relaxed">
-                        <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-coral/10 text-coral">
+                        <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-coral/30 text-coral dark:bg-coral/10">
                           <Icon name="check" className="h-3 w-3" />
                         </span>
                         {pt}

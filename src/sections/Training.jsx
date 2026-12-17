@@ -18,7 +18,7 @@ export default function Training() {
               <div className="absolute -right-6 -top-8 font-display text-[9rem] font-extrabold leading-none text-line/[0.04] transition duration-500 group-hover:text-coral/10" aria-hidden="true">
                 {t.duration.split(' ')[0]}
               </div>
-              <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-coral/10 text-coral">
+              <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-coral/30 text-coral dark:bg-coral/10">
                 <Icon name={t.icon} className="h-6 w-6" />
               </span>
               <p className="relative mt-6 text-sm font-semibold text-muted">{t.kind}</p>
@@ -30,7 +30,7 @@ export default function Training() {
           </Reveal>
         ))}
       </div>
-      <Reveal delay={0.15} className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-dashed border-line/20 px-7 py-5">
+      <Reveal delay={0.15} className="glow mt-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-dashed border-line/20 px-7 py-5">
         <p className="font-semibold">Total professional internship experience</p>
         <p className="font-display text-2xl font-bold text-coral">{totalInternship}</p>
       </Reveal>

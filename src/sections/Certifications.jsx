@@ -47,7 +47,7 @@ function Preview({ cert, onOpen }) {
       <button
         type="button"
         onClick={() => onOpen(cert)}
-        className="group relative block w-full overflow-hidden rounded-2xl border border-line/10 bg-bg"
+        className="glow group relative block w-full overflow-hidden rounded-2xl border border-line/10 bg-bg"
         aria-label={`Enlarge certificate: ${cert.title}`}
       >
         <img src={asset(cert.image)} alt={cert.imageAlt} loading="lazy" className="aspect-[4/3] w-full object-contain transition duration-500 group-hover:scale-[1.03]" />
@@ -78,7 +78,7 @@ export default function Certifications() {
         <Reveal key={c.title} className="card grid items-center gap-8 p-4 sm:p-6 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
           <Preview cert={c} onOpen={setOpen} />
           <div className="p-2 sm:p-4">
-            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-coral/10 text-coral">
+            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-coral/30 text-coral dark:bg-coral/10">
               <Icon name="award" className="h-6 w-6" />
             </span>
             <h3 className="mt-5 text-[clamp(1.6rem,3vw,2.2rem)] font-bold leading-tight">{c.title}</h3>
@@ -89,7 +89,7 @@ export default function Certifications() {
                 ['Year', c.year],
                 ['Grade', c.grade],
               ].map(([k, v]) => (
-                <div key={k} className="rounded-2xl border border-line/10 p-4">
+                <div key={k} className="glow rounded-2xl border border-line/10 p-4">
                   <dt className="text-xs font-semibold text-muted">{k}</dt>
                   <dd className={k === 'Issued by' ? 'mt-1 text-sm font-semibold' : 'mt-1 font-display text-2xl font-bold text-coral'}>{v}</dd>
                 </div>

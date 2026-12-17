@@ -4,24 +4,32 @@
 
 /* Theme tokens (RGB channels so Tailwind can apply opacity). */
 :root {
-  --bg: 250 250 247;
-  --surface: 255 255 255;
-  --ink: 14 17 23;
-  --muted: 88 94 110;
-  --line: 14 17 23;
-  --coral: 226 78 36;
-  --cobalt: 49 82 214;
-  --mint: 5 150 105;
+  --bg: 245 245 245; /* #F5F5F5 */
+  --surface: 255 255 255; /* #FFFFFF */
+  --ink: 0 0 0; /* #000000 */
+  --muted: 92 92 92;
+  --line: 0 0 0;
+  --coral: 255 171 0; /* #FFAB00 */
+  --cobalt: 44 44 44; /* #2C2C2C */
+  --mint: 255 171 0;
+  --accent-text: 44 44 44;
+  --title-from: 0 0 0;
+  --title-to: 44 44 44;
+  /* The one hover glow shared by every card and button. */
+  --hover-glow: 0 0 0 1px rgb(255 171 0 / 0.7), 0 0 28px 2px rgb(255 171 0 / 0.45);
 }
 .dark {
-  --bg: 12 15 20;
-  --surface: 20 24 32;
-  --ink: 238 240 245;
-  --muted: 150 157 175;
+  --bg: 0 0 0;
+  --surface: 44 44 44;
+  --ink: 245 245 245;
+  --muted: 176 176 176;
   --line: 255 255 255;
-  --coral: 255 112 72;
-  --cobalt: 116 143 252;
-  --mint: 52 211 153;
+  --coral: 255 171 0;
+  --cobalt: 245 245 245;
+  --mint: 255 171 0;
+  --accent-text: 255 171 0;
+  --title-from: 255 171 0;
+  --title-to: 255 255 255;
 }
 
 @layer base {
@@ -44,7 +52,7 @@
     background: rgb(var(--coral) / 0.3);
   }
   :focus-visible {
-    outline: 2px solid rgb(var(--coral));
+    outline: 2px solid rgb(var(--accent-text));
     outline-offset: 3px;
     border-radius: 8px;
   }
@@ -57,6 +65,7 @@
   .card {
     @apply rounded-3xl border border-line/10 bg-surface/70 backdrop-blur-sm;
     box-shadow: 0 1px 0 rgb(var(--line) / 0.04), 0 20px 50px -30px rgb(0 0 0 / 0.35);
+    transition: box-shadow 0.3s ease;
   }
   .chip {
     @apply inline-flex items-center gap-1.5 rounded-full border border-line/10 bg-line/[0.03] px-3 py-1 text-[13px] font-medium text-ink/85;
@@ -68,23 +77,22 @@
     @apply relative inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full px-5 text-[15px] font-semibold transition duration-200 active:scale-[0.97];
   }
   .btn-primary {
-    @apply btn text-white;
-    background: linear-gradient(120deg, rgb(var(--coral)), rgb(var(--coral) / 0.85) 40%, rgb(var(--cobalt)));
+    @apply btn text-black;
+    background: linear-gradient(120deg, rgb(var(--coral)), rgb(var(--coral) / 0.85) 40%, rgb(var(--coral)));
     background-size: 180% 100%;
     box-shadow: 0 10px 30px -10px rgb(var(--coral) / 0.6);
   }
   .btn-primary:hover {
     background-position: 100% 0;
-    box-shadow: 0 14px 36px -10px rgb(var(--cobalt) / 0.6);
   }
   .btn-ghost {
-    @apply btn border border-line/15 bg-surface/60 text-ink hover:border-line/30 hover:bg-surface;
+    @apply btn border border-line/15 bg-surface/60 text-ink hover:border-coral/50 hover:bg-surface;
   }
   .icon-btn {
     @apply inline-flex h-11 w-11 items-center justify-center rounded-full border border-line/10 bg-surface/60 text-ink/80 transition hover:-translate-y-0.5 hover:border-coral/50 hover:text-coral;
   }
   .gradient-text {
-    background: linear-gradient(100deg, rgb(var(--coral)), rgb(var(--cobalt)));
+    background: linear-gradient(100deg, rgb(var(--title-from)), rgb(var(--title-to)));
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -94,6 +102,18 @@
   }
   .field {
     @apply w-full rounded-2xl border border-line/15 bg-bg/60 px-4 py-3 text-base text-ink placeholder:text-muted/70 transition focus:border-coral/60 focus:outline-none focus:ring-4 focus:ring-coral/15;
+  }
+  .glow {
+    transition: box-shadow 0.3s ease;
+  }
+  .card:hover,
+  .btn-primary:hover,
+  .btn-ghost:hover,
+  .icon-btn:hover,
+  .glow:hover,
+  .glow-parent:hover .glow-child,
+  .field:hover:not(:focus) {
+    box-shadow: var(--hover-glow);
   }
 }
 

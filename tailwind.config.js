@@ -16,6 +16,8 @@ export default {
         cobalt: v('cobalt'),
         mint: v('mint'),
       },
+      // Accent used as text/icon colour: orange on dark, charcoal on light so it stays readable.
+      textColor: { coral: v('accent-text'), mint: v('accent-text') },
       fontFamily: {
         display: ['Sora', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],

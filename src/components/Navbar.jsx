@@ -63,7 +63,9 @@ export default function Navbar({ theme, onToggleTheme }) {
         )}
       >
         <a href="#top" className="flex items-center gap-2.5 font-display text-lg font-bold" aria-label="Nikil V — back to top">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-ink text-sm text-bg">NV</span>
+<span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-coral to-coral/80 text-black shadow-lg shadow-coral/30 transition-transform duration-300 group-hover:rotate-[-8deg]">
+  <Icon name="code" className="h-5 w-5" />
+</span>
           <span className="hidden sm:inline">{personal.name}</span>
         </a>
 
@@ -74,7 +76,7 @@ export default function Navbar({ theme, onToggleTheme }) {
                 href={`#${l.id}`}
                 aria-current={active === l.id ? 'true' : undefined}
                 className={cx(
-                  'relative rounded-full px-3 py-2 text-sm font-semibold transition-colors',
+                  'glow relative rounded-full px-3 py-2 text-sm font-semibold transition-[color,box-shadow]',
                   active === l.id ? 'text-ink' : 'text-muted hover:text-ink'
                 )}
               >
@@ -126,8 +128,8 @@ export default function Navbar({ theme, onToggleTheme }) {
                     href={`#${l.id}`}
                     onClick={() => setOpen(false)}
                     className={cx(
-                      'flex min-h-[48px] items-center rounded-2xl px-4 text-base font-semibold',
-                      active === l.id ? 'bg-coral/10 text-coral' : 'hover:bg-line/5'
+                      'glow flex min-h-[48px] items-center rounded-2xl px-4 text-base font-semibold',
+                      active === l.id ? 'bg-coral/30 text-coral dark:bg-coral/10' : 'hover:bg-line/5'
                     )}
                   >
                     {l.label}

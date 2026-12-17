@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <p className="font-display text-[clamp(2.5rem,8vw,5.5rem)] font-extrabold leading-none tracking-[-0.04em]">
               {personal.name}
-              <span className="text-coral">.</span>
+              <span className="text-[rgb(var(--coral))]">.</span>
             </p>
             <p className="mt-3 text-lg text-muted">{personal.title} · {personal.location}</p>
           </div>
@@ -41,9 +41,9 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col-reverse items-start justify-between gap-4 border-t border-line/10 pt-6 text-sm text-muted sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()}. Build by {personal.name} </p>
-          <a href="#top" className="inline-flex items-center gap-2 font-semibold hover:text-ink">
+          <a href="#top" className="glow-parent inline-flex items-center gap-2 font-semibold hover:text-ink">
             Back to top
-            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-line/15">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-line/15 glow-child transition">
               <Icon name="chevronUp" className="h-4 w-4" />
             </span>
           </a>

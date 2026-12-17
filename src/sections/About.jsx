@@ -19,8 +19,8 @@ export default function About() {
           <p className="text-[clamp(1.15rem,2vw,1.4rem)] leading-relaxed text-ink/90">{personal.bio}</p>
           <dl className="mt-10 grid gap-4 sm:grid-cols-2">
             {facts.map((f) => (
-              <div key={f.label} className="flex items-start gap-3 rounded-2xl border border-line/10 p-4">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-coral/10 text-coral">
+              <div key={f.label} className="glow flex items-start gap-3 rounded-2xl border border-line/10 p-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-coral/30 text-coral dark:bg-coral/10">
                   <Icon name={f.icon} />
                 </span>
                 <div>
@@ -32,7 +32,7 @@ export default function About() {
           </dl>
         </Reveal>
 
-        <Reveal delay={0.1} className="relative overflow-hidden rounded-3xl bg-ink p-7 text-bg sm:p-10">
+        <Reveal delay={0.1} className="glow relative overflow-hidden rounded-3xl bg-ink p-7 text-bg sm:p-10">
           <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-coral/40 blur-3xl" aria-hidden="true" />
           <div className="absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-cobalt/40 blur-3xl" aria-hidden="true" />
           <div className="relative">

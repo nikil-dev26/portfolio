@@ -54,13 +54,13 @@ export default function ProfilePortrait({ src, alt, children }) {
           }}
           aria-hidden="true"
         />
-        <div className="relative overflow-hidden rounded-[calc(2rem-2px)] bg-[#10141c]">
+        <div className="relative overflow-hidden rounded-[calc(2rem-2px)] bg-black">
           {/* themed backdrop behind the cutout */}
           <div
             className="absolute inset-0"
             style={{
               background:
-                'radial-gradient(85% 60% at 80% 8%, rgb(var(--coral) / .55), transparent 60%), radial-gradient(80% 60% at 8% 100%, rgb(var(--cobalt) / .55), transparent 60%), linear-gradient(180deg, #161b26, #0c0f14)',
+                'radial-gradient(85% 60% at 80% 8%, rgb(var(--coral) / .55), transparent 60%), radial-gradient(80% 60% at 8% 100%, rgb(245 245 245 / .18), transparent 60%), linear-gradient(180deg, #2c2c2c, #000000)',
             }}
             aria-hidden="true"
           />

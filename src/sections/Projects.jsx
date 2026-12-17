@@ -27,9 +27,9 @@ function Cover({ p, large }) {
     <div
       className="relative flex h-full w-full items-center justify-center overflow-hidden"
       style={{
-        background: `radial-gradient(120% 90% at 85% 10%, hsl(${p.hue} 85% 60% / .55), transparent 55%),
-                     radial-gradient(90% 80% at 10% 100%, hsl(${(p.hue + 60) % 360} 80% 55% / .35), transparent 60%),
-                     #10141c`,
+        background: `radial-gradient(120% 90% at 85% 10%, rgb(255 171 0 / .5), transparent 55%),
+                     radial-gradient(90% 80% at 10% 100%, rgb(245 245 245 / .16), transparent 60%),
+                     #2c2c2c`,
       }}
     >
       <div className="bg-grid absolute inset-0 opacity-60 [mask-image:none]" style={{ backgroundSize: '28px 28px' }} aria-hidden="true" />
@@ -91,7 +91,7 @@ function ProjectCard({ p, index, onOpen }) {
   return (
     <article
       onMouseMove={onMove}
-      className="card spotlight group relative flex h-full flex-col overflow-hidden p-2.5 transition duration-300 hover:-translate-y-1.5 hover:border-coral/30 hover:shadow-2xl"
+      className="card spotlight group relative flex h-full flex-col overflow-hidden p-2.5 transition duration-300 hover:-translate-y-1.5 hover:border-coral/30"
     >
       <div className={cx('overflow-hidden rounded-[1.25rem]', large ? 'aspect-[16/9]' : 'aspect-[16/10]')}>
         <Cover p={p} large={large} />
@@ -111,7 +111,7 @@ function ProjectCard({ p, index, onOpen }) {
             aria-label={`View details for ${p.name}`}
           >
             View details
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink text-bg transition group-hover:rotate-[-45deg] group-hover:bg-coral group-hover:text-white">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink text-bg transition group-hover:rotate-[-45deg] group-hover:bg-coral group-hover:text-black">
               <Icon name="arrowRight" className="h-4 w-4" />
             </span>
           </button>

@@ -128,7 +128,7 @@ export default function Hero() {
             <div className="mb-2 flex gap-1.5">
               <span className="h-2.5 w-2.5 rounded-full bg-coral/80" />
               <span className="h-2.5 w-2.5 rounded-full bg-cobalt/60" />
-              <span className="h-2.5 w-2.5 rounded-full bg-mint/70" />
+              <span className="h-2.5 w-2.5 rounded-full bg-muted/70" />
             </div>
             <p><span className="text-cobalt">const</span> stack = [</p>
             <p className="pl-4 text-coral">'MongoDB', 'Express',</p>
